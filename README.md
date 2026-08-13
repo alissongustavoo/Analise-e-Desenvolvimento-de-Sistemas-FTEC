@@ -21,6 +21,8 @@ Aqui serão armazenados exercícios, trabalhos, projetos, anotações e materiai
 
 Cada período contém as disciplinas cursadas e seus respectivos materiais, como:
 
+- Plano de ensino
+- Plano de turoria
 - Exercícios
 - Trabalhos
 - Projetos
